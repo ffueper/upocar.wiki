@@ -4,7 +4,7 @@ INICIAR GIT:
 git init
 
 CLONAR: 
-git clone --branch develop https://gitlab.fujiemergya.es/fomento/i-eit-web.git
+git clone --branch develop https://github.com/ffueper/UPOCAR.git
 
 ELIMINAR REPOSITORIO creado con git init: 
 rm -rf .git
