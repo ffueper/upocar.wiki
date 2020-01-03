@@ -6,12 +6,12 @@ Welcome to the UPOCAR wiki!
 > Ejemplo : one2many = 2 (HECHO nº total 5) many2one = 2 (FALTA nº total 1)> 
 
 ### **RELACIONES**
-one2many = 2
-many2one = 2
+one2many = 2 (HECHO nº total 4)
+many2one = 2 (HECHO nº total 4)
 many2many = 2
 
 ### **VISTAS AVANZADAS**
-graph = 1 
+graph = 1 (HECHO nº total 1)
 calendar = 1
 gantt = 1
 search = 1
@@ -31,4 +31,4 @@ Restricción funcional con clausula _sql_constraint = 1
 Botón con método asociado en el modelo = 1
 
 ### **VISTAS TREE Y FORM**
-En todos los modelos
+En todos los modelos (HECHO)
