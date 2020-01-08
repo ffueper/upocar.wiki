@@ -12,10 +12,10 @@ many2many = 2
 
 ### **VISTAS AVANZADAS**
 graph = 1 (HECHO nº total 1)
-calendar = 1
-gantt = 1
-search = 1
-kanban = 1
+calendar = 1 (HECHO nº total 1)
+gantt = 1 (NO se puede hacer)
+search = 1 (HECHO nº total 4)
+kanban = 1 (Falta nº total 1)
 
 ### **WORKFLOW**
 Definición workflow = 1
