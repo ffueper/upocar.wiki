@@ -6,29 +6,29 @@ Welcome to the UPOCAR wiki!
 > Ejemplo : one2many = 2 (HECHO nº total 5) many2one = 2 (FALTA nº total 1)> 
 
 ### **RELACIONES**
-one2many = 2 (HECHO nº total 4)
-many2one = 2 (HECHO nº total 4)
-many2many = 2
+* one2many = 2 (HECHO nº total 4)
+* many2one = 2 (HECHO nº total 4)
+* many2many = 2
 
 ### **VISTAS AVANZADAS**
-graph = 1 (HECHO nº total 1)
-calendar = 1 (HECHO nº total 1)
-gantt = 1 (NO se puede hacer)
-search = 1 (HECHO nº total 4)
-kanban = 1 (Falta nº total 1)
+* graph = 1 (HECHO nº total 1)
+* calendar = 1 (HECHO nº total 1)
+* gantt = 1 (NO se puede hacer)
+* search = 1 (HECHO nº total 4)
+* kanban = 1 (Falta nº total 1)
 
 ### **WORKFLOW**
-Definición workflow = 1
-Vista del workflow = 1
+* Definición workflow = 1
+* Vista del workflow = 1
 
 ### **DATOS DEMO**
 
 ### **COMPORTAMIENTOS NO BASICOS**
-Campo funcional 1
-Validación on_change = 1
-Restricción funcional con clausula _constraint = 1
-Restricción funcional con clausula _sql_constraint = 1
-Botón con método asociado en el modelo = 1
+* Campo funcional 1
+* Validación on_change = 1
+* Restricción funcional con clausula _constraint = 1
+* Restricción funcional con clausula _sql_constraint = 1 (Hecho nº total 2)
+* Botón con método asociado en el modelo = 1
 
 ### **VISTAS TREE Y FORM**
 En todos los modelos (HECHO)
