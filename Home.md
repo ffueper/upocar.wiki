@@ -1,6 +1,6 @@
 Welcome to the UPOCAR wiki!
 
-<a href='https://postimg.cc/Lqcfd6qK' target='_blank'><img src='https://i.postimg.cc/sXXJhMsX/image.png' border='0' with=100% alt='UML'/></a>
+<a href='https://postimg.cc/s1sJP2hR' target='_blank'><img src='https://i.postimg.cc/VsbH8rs5/image.png' border='0' with=100% alt='UML'/></a>
 
 # **REQUISITOS DEL SISTEMA:**
 > Ejemplo : one2many = 2 (HECHO nº total 5) many2one = 2 (FALTA nº total 1)> 
