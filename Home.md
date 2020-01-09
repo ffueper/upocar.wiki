@@ -24,7 +24,7 @@ Welcome to the UPOCAR wiki!
 ### **DATOS DEMO**
 En proceso
 ### **COMPORTAMIENTOS NO BASICOS**
-* Campo funcional 1
+* Campo funcional (campo precalculado) = 1
 * Validación on_change = 1
 * Restricción funcional con clausula _constraint = 1
 * Restricción funcional con clausula _sql_constraint = 1 (Hecho nº total 2)
