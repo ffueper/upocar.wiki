@@ -1,5 +1,5 @@
 Welcome to the UPOCAR wiki!
-![](https://imgur.com/4apPh1H)
+![](https://i.postimg.cc/x8B36FZQ/be0c5510-9047-462c-89f3-afbba3968048-200x200.png)
 # Dado que las Gantt no van en la versión que usamos y que las kanban no se han visto en detalle,  pues que las sustituyan por alguna de las otras vistas avanzadas. Es decir, que en vez de poner una vista de gráficos y una de Search, pues que haya dos de cada uno de estos tipos, por ejemplo.
 
 <a href='https://postimg.cc/s1sJP2hR' target='_blank'><img src='https://i.postimg.cc/VsbH8rs5/image.png' border='0' with=100% alt='UML'/></a>
