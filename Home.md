@@ -13,7 +13,7 @@ Welcome to the UPOCAR wiki!
 * many2many = 2 (HECHO nº total 3)
 
 ### **VISTAS AVANZADAS**
-* graph = 1 (HECHO nº total 1)
+* graph = 1 (HECHO nº total 2)
 * calendar = 1 (HECHO nº total 1)
 * gantt = 1 (NO se puede hacer)
 * search = 1 (HECHO nº total 4)
